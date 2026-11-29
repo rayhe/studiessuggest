@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'dancing-cut-dementia-risk-76-percent', title: 'Dancing Was the Only Exercise Linked to Lower Dementia Risk. In 469 Adults Over 75, Frequent Dancers Had 76% Lower Risk' },
     { slug: 'eggs-dont-raise-heart-disease-risk', title: 'An Egg a Day Didn\'t Raise Heart Risk. In 215,618 People Followed for 32 Years, the Yolk Was Innocent and the Bacon Was the Problem' },
     { slug: 'stents-no-better-than-sham-orbita-trial', title: 'Heart Stents Didn\'t Beat a Fake Operation. A 200-Patient Sham Trial Found the Relief Was Mostly Placebo' },
     { slug: 'taking-photos-makes-you-forget', title: 'Taking Photos Makes You Forget. A Museum Study Found the Camera Remembers What You Don\'t, Unless You Zoom In' },
