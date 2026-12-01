@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'running-doesnt-wreck-your-knees', title: 'Running Doesn\'t Wreck Your Knees. Recreational Runners Had Less Arthritis Than People Who Never Ran.' },
     { slug: 'expensive-placebo-beats-cheap-placebo', title: 'A $2.50 Sugar Pill Relieved Pain Better Than a 10-Cent One. The Pills Were Identical.' },
     { slug: 'dancing-cut-dementia-risk-76-percent', title: 'Dancing Was the Only Exercise Linked to Lower Dementia Risk. In 469 Adults Over 75, Frequent Dancers Had 76% Lower Risk' },
     { slug: 'eggs-dont-raise-heart-disease-risk', title: 'An Egg a Day Didn\'t Raise Heart Risk. In 215,618 People Followed for 32 Years, the Yolk Was Innocent and the Bacon Was the Problem' },
