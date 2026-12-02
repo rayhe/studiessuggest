@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'thyroid-cancer-epidemic-that-wasnt', title: 'South Korea Found Fifteen Times More Thyroid Cancer. The Death Rate Never Moved.' },
     { slug: 'running-doesnt-wreck-your-knees', title: 'Running Doesn\'t Wreck Your Knees. Recreational Runners Had Less Arthritis Than People Who Never Ran.' },
     { slug: 'expensive-placebo-beats-cheap-placebo', title: 'A $2.50 Sugar Pill Relieved Pain Better Than a 10-Cent One. The Pills Were Identical.' },
     { slug: 'dancing-cut-dementia-risk-76-percent', title: 'Dancing Was the Only Exercise Linked to Lower Dementia Risk. In 469 Adults Over 75, Frequent Dancers Had 76% Lower Risk' },
