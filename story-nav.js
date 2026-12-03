@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'warm-bath-before-bed-fall-asleep-faster', title: 'A Warm Bath 90 Minutes Before Bed Helps You Fall Asleep Faster, 17 Studies Show' },
     { slug: 'thyroid-cancer-epidemic-that-wasnt', title: 'South Korea Found Fifteen Times More Thyroid Cancer. The Death Rate Never Moved.' },
     { slug: 'running-doesnt-wreck-your-knees', title: 'Running Doesn\'t Wreck Your Knees. Recreational Runners Had Less Arthritis Than People Who Never Ran.' },
     { slug: 'expensive-placebo-beats-cheap-placebo', title: 'A $2.50 Sugar Pill Relieved Pain Better Than a 10-Cent One. The Pills Were Identical.' },
