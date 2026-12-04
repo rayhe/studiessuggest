@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'spotlight-effect-barry-manilow-t-shirt', title: 'You Were Sure Half the Room Noticed Your Embarrassing T-Shirt. Only a Quarter Did.' },
     { slug: 'warm-bath-before-bed-fall-asleep-faster', title: 'A Warm Bath 90 Minutes Before Bed Helps You Fall Asleep Faster, 17 Studies Show' },
     { slug: 'thyroid-cancer-epidemic-that-wasnt', title: 'South Korea Found Fifteen Times More Thyroid Cancer. The Death Rate Never Moved.' },
     { slug: 'running-doesnt-wreck-your-knees', title: 'Running Doesn\'t Wreck Your Knees. Recreational Runners Had Less Arthritis Than People Who Never Ran.' },
