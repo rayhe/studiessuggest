@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'fiction-empathy-boost-mostly-vanished', title: 'Reading Literary Fiction Was Supposed to Make You Better at Reading Minds. After 2,500 People in Failed Replications, the Effect Is Real but Barely There.' },
     { slug: '10000-hour-rule-practice-explains-14-percent', title: '10,000 Hours Won\'t Make You an Expert. Across 88 Studies, Practice Explained Only 14% of Who Got Good.' },
     { slug: 'spotlight-effect-barry-manilow-t-shirt', title: 'You Were Sure Half the Room Noticed Your Embarrassing T-Shirt. Only a Quarter Did.' },
     { slug: 'warm-bath-before-bed-fall-asleep-faster', title: 'A Warm Bath 90 Minutes Before Bed Helps You Fall Asleep Faster, 17 Studies Show' },
