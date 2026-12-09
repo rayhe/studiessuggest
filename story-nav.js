@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'shingles-vaccine-dementia-birthday-cutoff', title: 'A Shingles Shot Was Never Meant to Protect the Brain. In Wales, People Born a Week Later Had 20% Fewer Dementia Diagnoses.' },
     { slug: 'testing-beats-rereading-memory', title: 'Testing Yourself Beats Rereading. After a Week, Self-Testers Remembered 61%; Rereaders Who Read 14 Times Remembered 40%.' },
     { slug: 'ice-baths-blunt-muscle-gains', title: 'Your Post-Workout Ice Bath Cut Muscle Growth by Two-Thirds. In 21 Lifters, the Cold Group Gained 103 Grams Against 309.' },
     { slug: 'fiction-empathy-boost-mostly-vanished', title: 'Reading Literary Fiction Was Supposed to Make You Better at Reading Minds. After 2,500 People in Failed Replications, the Effect Is Real but Barely There.' },
