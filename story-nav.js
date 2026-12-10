@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'chatgpt-homework-help-hurt-exam-scores', title: 'ChatGPT Raised Practice Scores 48%. When It Was Taken Away, Students Scored 17% Worse Than Classmates Who Never Had It.' },
     { slug: 'shingles-vaccine-dementia-birthday-cutoff', title: 'A Shingles Shot Was Never Meant to Protect the Brain. In Wales, People Born a Week Later Had 20% Fewer Dementia Diagnoses.' },
     { slug: 'testing-beats-rereading-memory', title: 'Testing Yourself Beats Rereading. After a Week, Self-Testers Remembered 61%; Rereaders Who Read 14 Times Remembered 40%.' },
     { slug: 'ice-baths-blunt-muscle-gains', title: 'Your Post-Workout Ice Bath Cut Muscle Growth by Two-Thirds. In 21 Lifters, the Cold Group Gained 103 Grams Against 309.' },
