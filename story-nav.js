@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'creatine-memory-benefit-vanished-recount', title: 'Creatine Was Sold as a Brain Supplement on a Meta-Analysis. Recount the Same People Once, and the Memory Benefit Vanishes Except After Age 66.' },
     { slug: 'chatgpt-homework-help-hurt-exam-scores', title: 'ChatGPT Raised Practice Scores 48%. When It Was Taken Away, Students Scored 17% Worse Than Classmates Who Never Had It.' },
     { slug: 'shingles-vaccine-dementia-birthday-cutoff', title: 'A Shingles Shot Was Never Meant to Protect the Brain. In Wales, People Born a Week Later Had 20% Fewer Dementia Diagnoses.' },
     { slug: 'testing-beats-rereading-memory', title: 'Testing Yourself Beats Rereading. After a Week, Self-Testers Remembered 61%; Rereaders Who Read 14 Times Remembered 40%.' },
