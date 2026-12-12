@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'potassium-salt-model-296-million-deaths', title: 'Changing the Salt, Not Banning It, Could Prevent 2.96 Million Deaths a Year. That Number Is a Model, and the Trial Beneath It Is Real.' },
     { slug: 'creatine-memory-benefit-vanished-recount', title: 'Creatine Was Sold as a Brain Supplement on a Meta-Analysis. Recount the Same People Once, and the Memory Benefit Vanishes Except After Age 66.' },
     { slug: 'chatgpt-homework-help-hurt-exam-scores', title: 'ChatGPT Raised Practice Scores 48%. When It Was Taken Away, Students Scored 17% Worse Than Classmates Who Never Had It.' },
     { slug: 'shingles-vaccine-dementia-birthday-cutoff', title: 'A Shingles Shot Was Never Meant to Protect the Brain. In Wales, People Born a Week Later Had 20% Fewer Dementia Diagnoses.' },
