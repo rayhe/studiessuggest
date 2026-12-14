@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'youngest-in-class-adhd-diagnosis-birthday-cutoff', title: 'Born in August, Diagnosed 34% More Often. The Youngest Kids in Class Look Like ADHD Next to Classmates Nearly a Year Older.' },
     { slug: 'halving-lit-windows-bird-collisions-elevenfold', title: 'Halving One Building\'s Lit Windows Cut Bird Collisions Elevenfold in Spring. The Building Never Even Went Dark.' },
     { slug: 'potassium-salt-model-296-million-deaths', title: 'Changing the Salt, Not Banning It, Could Prevent 2.96 Million Deaths a Year. That Number Is a Model, and the Trial Beneath It Is Real.' },
     { slug: 'creatine-memory-benefit-vanished-recount', title: 'Creatine Was Sold as a Brain Supplement on a Meta-Analysis. Recount the Same People Once, and the Memory Benefit Vanishes Except After Age 66.' },
