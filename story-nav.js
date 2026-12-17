@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'strangers-prayed-heart-surgery-no-benefit', title: 'Strangers Prayed for 604 Heart Patients for 14 Days. Complications Were 52% With Prayer and 51% Without, and 59% for Those Told for Certain.' },
     { slug: 'opioids-benefit-vanishes-after-twelve-weeks', title: 'Opioids Beat Placebo for Four Weeks. By Twelve Weeks, the Advantage Was Gone and the Trend Pointed the Other Way.' },
     { slug: 'hands-free-phone-driving-reaction-time', title: 'Hands-Free Was Supposed to Make Phone Calls Safe While Driving. Reaction Times Slowed Almost as Much as Holding the Phone, 0.18 Seconds Against 0.21.' },
     { slug: 'youngest-in-class-adhd-diagnosis-birthday-cutoff', title: 'Born in August, Diagnosed 34% More Often. The Youngest Kids in Class Look Like ADHD Next to Classmates Nearly a Year Older.' },
