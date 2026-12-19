@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'mixed-math-practice-61-versus-38', title: 'Shuffling Math Problems Raised Scores From 38% to 61%. In 54 Classrooms, Mixed Practice Beat One Type at a Time a Month Later.' },
     { slug: 'giving-advice-raises-your-own-grades', title: 'Eight Minutes of Giving Advice Raised Students\' Own Grades. In a 1,982-Student Trial, Advising Younger Kids Beat Doing Nothing.' },
     { slug: 'strangers-prayed-heart-surgery-no-benefit', title: 'Strangers Prayed for 604 Heart Patients for 14 Days. Complications Were 52% With Prayer and 51% Without, and 59% for Those Told for Certain.' },
     { slug: 'opioids-benefit-vanishes-after-twelve-weeks', title: 'Opioids Beat Placebo for Four Weeks. By Twelve Weeks, the Advantage Was Gone and the Trend Pointed the Other Way.' },
