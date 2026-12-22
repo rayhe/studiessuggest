@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'tennessee-prek-lottery-winners-scored-lower-sixth-grade', title: 'Winning Tennessee\'s Pre-K Lottery Left Kids Behind by Sixth Grade. In 2,990 Children, the Waitlist Group Scored Higher in Math, Reading, and Science.' },
     { slug: 'metabolism-stable-age-20-to-60-6421-people', title: 'Your Metabolism Does Not Slow Down at 40. In 6,421 People, Size-Adjusted Calorie Burn Held Flat From 20 to 60, Then Fell 0.7% a Year.' },
     { slug: 'temptation-bundling-gym-only-audiobooks', title: 'Locking Audiobooks in the Gym Raised Visits 51% in Week One. Then the Effect Decayed, and a 6,792-Person Trial Found 10% to 14%.' },
     { slug: 'mixed-math-practice-61-versus-38', title: 'Shuffling Math Problems Raised Scores From 38% to 61%. In 54 Classrooms, Mixed Practice Beat One Type at a Time a Month Later.' },
