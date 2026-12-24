@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'gift-cards-lose-more-value-than-wrapped-gifts-476-presents', title: 'Gift Cards Lost More Value Than Wrapped Gifts. Across 476 Christmas Presents, Cards Kept 86 Cents on the Dollar and Objects Kept 93.' },
     { slug: 'if-then-plans-work-quarter-famous-effect-642-tests', title: 'If-Then Plans Work, at a Quarter of Their Famous Size. Across 642 Tests, the Effect Fell From d = 0.65 to d = 0.15 After Correcting for Publication Bias.' },
     { slug: 'tennessee-prek-lottery-winners-scored-lower-sixth-grade', title: 'Winning Tennessee\'s Pre-K Lottery Left Kids Behind by Sixth Grade. In 2,990 Children, the Waitlist Group Scored Higher in Math, Reading, and Science.' },
     { slug: 'metabolism-stable-age-20-to-60-6421-people', title: 'Your Metabolism Does Not Slow Down at 40. In 6,421 People, Size-Adjusted Calorie Burn Held Flat From 20 to 60, Then Fell 0.7% a Year.' },
