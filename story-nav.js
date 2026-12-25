@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'gratitude-letters-land-better-than-writers-expect-634-pairs', title: 'Your Thank-You Note Will Land Better Than You Think. Across 634 Writer and Recipient Pairs, Recipients Felt More Positive Than Writers Predicted, by d = 0.63.' },
     { slug: 'gift-cards-lose-more-value-than-wrapped-gifts-476-presents', title: 'Gift Cards Lost More Value Than Wrapped Gifts. Across 476 Christmas Presents, Cards Kept 86 Cents on the Dollar and Objects Kept 93.' },
     { slug: 'if-then-plans-work-quarter-famous-effect-642-tests', title: 'If-Then Plans Work, at a Quarter of Their Famous Size. Across 642 Tests, the Effect Fell From d = 0.65 to d = 0.15 After Correcting for Publication Bias.' },
     { slug: 'tennessee-prek-lottery-winners-scored-lower-sixth-grade', title: 'Winning Tennessee\'s Pre-K Lottery Left Kids Behind by Sixth Grade. In 2,990 Children, the Waitlist Group Scored Higher in Math, Reading, and Science.' },
