@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'lecturing-raised-failure-rates-55-percent-225-studies', title: 'Lecturing Raised Failure Rates 55%. Across 225 STEM Studies, Students Who Solved Problems in Class Scored 0.47 SD Higher, Then Felt They Learned Less.' },
     { slug: 'gratitude-letters-land-better-than-writers-expect-634-pairs', title: 'Your Thank-You Note Will Land Better Than You Think. Across 634 Writer and Recipient Pairs, Recipients Felt More Positive Than Writers Predicted, by d = 0.63.' },
     { slug: 'gift-cards-lose-more-value-than-wrapped-gifts-476-presents', title: 'Gift Cards Lost More Value Than Wrapped Gifts. Across 476 Christmas Presents, Cards Kept 86 Cents on the Dollar and Objects Kept 93.' },
     { slug: 'if-then-plans-work-quarter-famous-effect-642-tests', title: 'If-Then Plans Work, at a Quarter of Their Famous Size. Across 642 Tests, the Effect Fell From d = 0.65 to d = 0.15 After Correcting for Publication Bias.' },
