@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'mindfulness-course-matched-escitalopram-anxiety-276-adults', title: 'An Eight-Week Mindfulness Course Matched a First-Line Anxiety Drug. In 276 Adults, Anxiety Fell 1.35 Points With Meditation and 1.43 With Escitalopram, While Side Effects Hit 15% Versus 79%.' },
     { slug: 'lecturing-raised-failure-rates-55-percent-225-studies', title: 'Lecturing Raised Failure Rates 55%. Across 225 STEM Studies, Students Who Solved Problems in Class Scored 0.47 SD Higher, Then Felt They Learned Less.' },
     { slug: 'gratitude-letters-land-better-than-writers-expect-634-pairs', title: 'Your Thank-You Note Will Land Better Than You Think. Across 634 Writer and Recipient Pairs, Recipients Felt More Positive Than Writers Predicted, by d = 0.63.' },
     { slug: 'gift-cards-lose-more-value-than-wrapped-gifts-476-presents', title: 'Gift Cards Lost More Value Than Wrapped Gifts. Across 476 Christmas Presents, Cards Kept 86 Cents on the Dollar and Objects Kept 93.' },
