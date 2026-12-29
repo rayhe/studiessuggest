@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'strangers-say-yes-twice-as-often-as-askers-expect', title: 'Strangers Said Yes Twice as Often as Askers Expected. To Get Five Questionnaires Filled, Students Predicted 20.5 Approaches and Needed 10.5.' },
     { slug: 'longer-colonoscopy-remembered-less-painful-682-patients', title: 'A Longer Colonoscopy Was Remembered as Less Painful. In 682 Patients, a Gentler Ending Cut Remembered Unpleasantness From 4.9 to 4.4.' },
     { slug: 'mindfulness-course-matched-escitalopram-anxiety-276-adults', title: 'An Eight-Week Mindfulness Course Matched a First-Line Anxiety Drug. In 276 Adults, Anxiety Fell 1.35 Points With Meditation and 1.43 With Escitalopram, While Side Effects Hit 15% Versus 79%.' },
     { slug: 'lecturing-raised-failure-rates-55-percent-225-studies', title: 'Lecturing Raised Failure Rates 55%. Across 225 STEM Studies, Students Who Solved Problems in Class Scored 0.47 SD Higher, Then Felt They Learned Less.' },
