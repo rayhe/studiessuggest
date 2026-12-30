@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'walking-breaks-cut-postmeal-glucose-17-percent-seven-trials', title: 'Standing Up Helped Your Blood Sugar a Little. Walking Instead Cut the Postmeal Rise 17%, Nearly Twice as Much, Across Seven Trials.' },
     { slug: 'strangers-say-yes-twice-as-often-as-askers-expect', title: 'Strangers Said Yes Twice as Often as Askers Expected. To Get Five Questionnaires Filled, Students Predicted 20.5 Approaches and Needed 10.5.' },
     { slug: 'longer-colonoscopy-remembered-less-painful-682-patients', title: 'A Longer Colonoscopy Was Remembered as Less Painful. In 682 Patients, a Gentler Ending Cut Remembered Unpleasantness From 4.9 to 4.4.' },
     { slug: 'mindfulness-course-matched-escitalopram-anxiety-276-adults', title: 'An Eight-Week Mindfulness Course Matched a First-Line Anxiety Drug. In 276 Adults, Anxiety Fell 1.35 Points With Meditation and 1.43 With Escitalopram, While Side Effects Hit 15% Versus 79%.' },
