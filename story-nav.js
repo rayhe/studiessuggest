@@ -4,6 +4,7 @@
 
   // Article order (newest first) — matches homepage grid order
   var articles = [
+    { slug: 'loaded-dice-moved-sentences-5-28-to-7-81-months', title: 'Junior Lawyers Rolled Loaded Dice to Set a Sentencing Demand. Rolling 9 Instead of 3 Raised the Sentence From 5.28 to 7.81 Months.' },
     { slug: 'walking-breaks-cut-postmeal-glucose-17-percent-seven-trials', title: 'Standing Up Helped Your Blood Sugar a Little. Walking Instead Cut the Postmeal Rise 17%, Nearly Twice as Much, Across Seven Trials.' },
     { slug: 'strangers-say-yes-twice-as-often-as-askers-expect', title: 'Strangers Said Yes Twice as Often as Askers Expected. To Get Five Questionnaires Filled, Students Predicted 20.5 Approaches and Needed 10.5.' },
     { slug: 'longer-colonoscopy-remembered-less-painful-682-patients', title: 'A Longer Colonoscopy Was Remembered as Less Painful. In 682 Patients, a Gentler Ending Cut Remembered Unpleasantness From 4.9 to 4.4.' },
